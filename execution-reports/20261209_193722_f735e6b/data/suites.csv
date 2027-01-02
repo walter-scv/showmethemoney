@@ -1,0 +1,8 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Dec 09 19:37:03 UTC 2026","Wed Dec 09 19:37:07 UTC 2026","3126","chromium","portfolio/portfolio.spec.ts","Portfolio @portfolio","","","portfolio page overview and asset detail panel @smoke @p0 @portfolio",""
+"passed","Wed Dec 09 19:37:04 UTC 2026","Wed Dec 09 19:37:12 UTC 2026","7404","chromium","portfolio/portfolio.spec.ts","Portfolio @portfolio","","","buy existing portfolio asset increases units and decreases balance @smoke @p0 @portfolio",""
+"passed","Wed Dec 09 19:37:13 UTC 2026","Wed Dec 09 19:37:19 UTC 2026","6256","chromium","portfolio/portfolio.spec.ts","Portfolio @portfolio","","","buying beyond available balance results in negative balance (known bug) @p1 @portfolio",""
+"passed","Wed Dec 09 19:37:12 UTC 2026","Wed Dec 09 19:37:18 UTC 2026","6312","chromium","portfolio/portfolio.spec.ts","Portfolio @portfolio","","","sell all units removes asset from portfolio and restores balance @smoke @p0 @portfolio",""
+"passed","Wed Dec 09 19:37:01 UTC 2026","Wed Dec 09 19:37:02 UTC 2026","655","chromium","example.spec.ts","","","","has title",""
+"passed","Wed Dec 09 19:37:01 UTC 2026","Wed Dec 09 19:37:03 UTC 2026","1588","chromium","example.spec.ts","","","","get started link",""
+"passed","Wed Dec 09 19:37:07 UTC 2026","Wed Dec 09 19:37:13 UTC 2026","6420","chromium","portfolio/portfolio.spec.ts","Portfolio @portfolio","","","buy new asset adds it to portfolio and shows vender spinbutton @smoke @p0 @portfolio",""
